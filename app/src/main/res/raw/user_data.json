@@ -1,0 +1,16 @@
+{
+  "status": 1,
+  "msg": "Success",
+  "salt_token": "2221ZoUxWR3V1775552157",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
+  "email_id": "sanjeev.madept@gmail.com",
+  "expirytime": "2082-07-12 05:51:54",
+  "profile_image": "https://d1k1fbyjmxpahf.cloudfront.net/nuggets/Image_83531715756553.png",
+  "name": "Sanjeev madept",
+  "user_id": 2221,
+  "authcode": "5843e5eed65115ba2e3bf9f7ebe1587cc4f4f915",
+  "acc_verify_status": 1,
+  "signup_type": 1,
+  "first_time": 1,
+  "update_profile": 1
+}
