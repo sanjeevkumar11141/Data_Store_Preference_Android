@@ -18,7 +18,7 @@ A modern Android application demonstrating **Jetpack DataStore Preferences** wit
 ##  Screenshots
 
 <p align="center">
-  <img src="screenshots/profile_screen.png" width="300" alt="Profile Screen"/>
+  <img src="screenshots/profile_screen.jpeg" width="300" alt="Profile Screen"/>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="screenshots/edit_profile_screen.png" width="300" alt="Edit Profile Screen"/>
 </p>
